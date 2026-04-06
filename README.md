@@ -1,60 +1,57 @@
- Python Foundations Assignment
+Python Foundations Assignment
 
- Overview
-This repository contains solutions to three Python programming tasks selected from different difficulty levels.  
-Each task demonstrates core programming concepts such as functions, loops, conditionals, and user interaction.
+Overview
+This repository contains solutions to three Python tasks from different levels.  
+Each program demonstrates fundamental Python concepts such as functions, loops, string manipulation, user input, and error handling.
 
-
-
-Project Structure
-
+📂 Project Structure
 python-foundations-assignment/
 │
-├── level1_prime.py
-├── level2_fibonacci.py
+├── level1_reverse_string.py
+├── level2_count_vowels.py
 ├── level3_calculator.py
 └── README.md
 
 
-
  ✅ Implemented Tasks
 
-🔹 Level 1: Prime Number Checker
-- Checks whether a given number is a prime number
-- Uses an optimized approach by checking divisibility up to the square root of the number
+🔹 Level 1: Reverse a String
+- Reverses a string entered by the user  
+- Uses Python slicing (`[::-1]`) for efficient reversal
 
+Example:
+Input: hello
+Output: olleh
 
+🔹 Level 2: Count Vowels in a String
+- Counts the number of vowels (`a, e, i, o, u`) in a string  
+- Loops through each character and increments a counter if it is a vowel
 
-🔹 Level 2: Fibonacci Sequence Generator
-- Generates a Fibonacci sequence up to a specified number of terms
-- Uses iteration for efficient computation
-
-Example output:
-0, 1, 1, 2, 3, 5, 8...
-
+Example:
+Input: hello
+Output: 2
 
 
  🔹 Level 3: CLI-Based Calculator
-- A command-line calculator that performs basic arithmetic operations:
-  - Addition
-  - Subtraction
-  - Multiplication
-  - Division
-- Includes:
+- Performs basic arithmetic operations:
+  - Addition (+)
+  - Subtraction (-)
+  - Multiplication (*)
+  - Division (/)
+- Features:
   - Input validation
-  - Error handling (e.g., division by zero)
-  - Continuous operation until user exits
+  - Division by zero handling
+  - Continuous operation until the user exits
 
 
 
- Technologies Used
+Technologies Used
 - Python 3
 - Command Line Interface (CLI)
-
-
 
  ▶️ How to Run the Programs
 
 1. Clone the repository:
-   ```bash
-   git clone https://github.com/kiagizaw-ui/python-foundations-assignment.git
+
+```bash
+git clone https://github.com/kiagizaw-ui/python-foundations-assignment.git
